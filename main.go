@@ -34,7 +34,7 @@ func main() {
 	// It is vulnerable to collision attacks, where two different inputs can produce the same hash output.
 	// Best practice is to use a secure hash function like SHA-256 or SHA-3.
 	hash := md5.New()
-	hash.Write([]byte("test"))
+	hash.Write([]byte("est"))
 	fmt.Printf("%x", hash.Sum(nil))
 
 	// Gosec G304: File path provided as taint input
