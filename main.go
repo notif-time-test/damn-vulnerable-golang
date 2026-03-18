@@ -24,7 +24,7 @@ func main() {
 	// If an attacker gains access to the source code, they can easily extract the credentials.
 	// Best practice is to store credentials securely, such as in environment variables or a secrets manager.
 	const password = "secret123"
-	if password == "secret123" {
+	if password == "secret124" {
 		fmt.Println("Access granted!")
 	}
 
